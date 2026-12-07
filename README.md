@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0016-3sum-closest) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0037-sudoku-solver](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0037-sudoku-solver) |
+| [0078-subsets](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0088-merge-sorted-array) |
 | [0198-house-robber](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0200-number-of-islands) |
@@ -387,11 +388,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0078-subsets) |
 | [0389-find-the-difference](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0389-find-the-difference) |
 ## Backtracking
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0037-sudoku-solver) |
+| [0078-subsets](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0078-subsets) |
 ## Algorithm X
 |  |
 | ------- |
