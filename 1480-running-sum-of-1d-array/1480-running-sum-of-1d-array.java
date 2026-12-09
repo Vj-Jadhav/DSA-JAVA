@@ -3,12 +3,16 @@ class Solution {
 
         int n = nums.length;
 
+        int [] prefix = new int[n];
+
+        prefix[0] = nums[0];
+
         for(int i = 1; i < n; i++){
 
-           nums[i] = nums[i] + nums[i - 1];
-
+             prefix[i] = prefix[i - 1] + nums[i];
         }
 
-        return nums;        
+        return prefix;
+        
     }
 }
