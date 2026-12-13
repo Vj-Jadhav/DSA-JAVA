@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0706-design-hashmap) |
 | [0733-flood-fill](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0733-flood-fill) |
 | [0746-min-cost-climbing-stairs](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0746-min-cost-climbing-stairs) |
+| [0867-transpose-matrix](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0867-transpose-matrix) |
 | [0997-find-the-town-judge](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0997-find-the-town-judge) |
 | [1020-number-of-enclaves](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/1020-number-of-enclaves) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -321,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0258-add-digits) |
+| [0867-transpose-matrix](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0867-transpose-matrix) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2295-replace-elements-in-an-array](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/2295-replace-elements-in-an-array) |
 ## Matrix
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0733-flood-fill) |
+| [0867-transpose-matrix](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0867-transpose-matrix) |
 | [1020-number-of-enclaves](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/1020-number-of-enclaves) |
 ## Brainteaser
 |  |
