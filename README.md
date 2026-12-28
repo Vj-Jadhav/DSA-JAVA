@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [3894-traffic-signal-color](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0701-insert-into-a-binary-search-tree](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0713-subarray-product-less-than-k](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0713-subarray-product-less-than-k) |
 | [0938-range-sum-of-bst](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0938-range-sum-of-bst) |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Greedy
 |  |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0239-sliding-window-maximum) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0713-subarray-product-less-than-k](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0713-subarray-product-less-than-k) |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 ## Heap (Priority Queue)
@@ -382,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0303-range-sum-query-immutable) |
 | [0713-subarray-product-less-than-k](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/0713-subarray-product-less-than-k) |
 | [1480-running-sum-of-1d-array](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/1480-running-sum-of-1d-array) |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2574-left-and-right-sum-differences](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/2574-left-and-right-sum-differences) |
 | [3903-smallest-stable-index-i](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Vj-Jadhav/DSA-JAVA/tree/master/3904-smallest-stable-index-ii) |
